@@ -1,5 +1,5 @@
 /*
-* Copyright (c) 2018,2021 Amir Czwink (amir130@hotmail.de)
+* Copyright (c) 2018-2026 Amir Czwink (amir130@hotmail.de)
 *
 * This file is part of Minesweeper-Bot.
 *
@@ -60,7 +60,7 @@ BoxState MineSweeperXPInterface::GetBoxState(uint16 row, uint16 col) const
 	uint32 boxChecksum;
 
 	if ((col < 0) || (row < 0) || (col > this->GetNumberOfColumns() - 1) || (row > this->GetNumberOfRows() - 1))
-		NOT_IMPLEMENTED_ERROR; //TODO: throw exception here
+		NOT_IMPLEMENTED_ERROR; //FIXME: throw exception here
 
 	boxChecksum = this->GetBoxPixelChecksum(col, row);
 
